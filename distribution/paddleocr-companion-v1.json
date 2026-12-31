@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "productId": "pdf-forge-paddleocr-companion",
+  "packageName": "com.harsh.pdfstudio.paddleocr",
+  "channel": "stable",
+  "latestVersionName": "1.0.0",
+  "latestVersionCode": 1,
+  "minPdfForgeVersionCode": 1,
+  "minAndroidSdk": 26,
+  "ipcProtocolVersion": 1,
+  "releaseDate": "2026-12-31",
+  "supportedAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "artifacts": {
+    "arm64-v8a": {
+      "url": "https://github.com/harshtomar001/PDF-Forge/releases/download/paddleocr-companion-v1.0.0/paddleocr-companion-arm64-v8a-release.apk",
+      "sha256": "f83ae5670a08134dcd82232420cce3133b2d42257654a7b48406b19aeefecac6"
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/harshtomar001/PDF-Forge/releases/download/paddleocr-companion-v1.0.0/paddleocr-companion-armeabi-v7a-release.apk",
+      "sha256": "6b30bbe985ad2fa830f8f6a0e5737b369d61f29de97a244baa2707d055bd7573"
+    },
+    "x86_64": {
+      "url": "https://github.com/harshtomar001/PDF-Forge/releases/download/paddleocr-companion-v1.0.0/paddleocr-companion-x86_64-release.apk",
+      "sha256": "8c8a4059bc7dd316b31f0df301c922495c410ddbe4f35c45ba6ad02612b9671e"
+    },
+    "universal": {
+      "url": "https://github.com/harshtomar001/PDF-Forge/releases/download/paddleocr-companion-v1.0.0/paddleocr-companion-universal-release.apk",
+      "sha256": "3f9002a74ed98ef965f36460599b35592e663cd2f35a9180959e778239d58db3"
+    }
+  }
+}
